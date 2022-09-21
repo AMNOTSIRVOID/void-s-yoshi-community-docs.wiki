@@ -5,6 +5,7 @@ dads array is a array of dads singing by default dads just has playstate.dad in 
 
 
 the cam will go to the character you push to it ex: 
-                                                    dads.push(dad2);
+                                                    
 
+                                                    dads.push(dad2);
                                                     dads.remove(dad);
